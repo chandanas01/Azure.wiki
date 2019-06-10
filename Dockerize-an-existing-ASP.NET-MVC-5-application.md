@@ -1,6 +1,6 @@
 Welcome to the Azure wiki!
 1.	First enable the Containers option from Programs and Features. Assumption: Docker for Windows has installed.
- ![](C:\Temp\1.png)
+ [Image](c:\temp\1.png)
 
 2.	Create the Dockerfile in root folder.
 
